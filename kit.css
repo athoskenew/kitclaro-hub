@@ -25,6 +25,7 @@
 [data-kit="margem"]      { --k: #15803D; --k2: #D97706; }
 [data-kit="btu"]         { --k: #0284C7; --k2: #F59E0B; }
 [data-kit="viagem"]      { --k: #0D9488; --k2: #F59E0B; }
+[data-kit="concreto"]    { --k: #475569; --k2: #D97706; }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 
 *, *::before, *::after { box-sizing: border-box; }
