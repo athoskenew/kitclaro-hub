@@ -36,6 +36,7 @@
 [data-kit="piscina"] { --k: #0369A1; --k2: #0D9488; }
 [data-kit="mei"] { --k: #047857; --k2: #0284C7; }
 [data-kit="reserva"] { --k: #0F766E; --k2: #2563EB; }
+[data-kit="ipva"] { --k: #B45309; --k2: #0369A1; }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="iluminacao"], [data-ct-theme="dark"] [data-kit="iluminacao"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="ferias"], [data-ct-theme="dark"] [data-kit="ferias"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
