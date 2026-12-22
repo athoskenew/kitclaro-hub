@@ -32,11 +32,13 @@
 [data-kit="ferias"]        { --k: #059669; --k2: #2563EB; --k-ink: color-mix(in srgb, var(--k) 62%, #0F172A); }
 [data-kit="salario"]       { --k: #1E40AF; --k2: #0D9488; --k-ink: color-mix(in srgb, var(--k) 70%, #0F172A); }
 [data-kit="rescisao"]      { --k: #6D28D9; --k2: #059669; --k-ink: color-mix(in srgb, var(--k) 72%, #0F172A); }
+[data-kit="aluguel"]       { --k: #0F766E; --k2: #D97706; --k-ink: color-mix(in srgb, var(--k) 72%, #0F172A); }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="iluminacao"], [data-ct-theme="dark"] [data-kit="iluminacao"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="ferias"], [data-ct-theme="dark"] [data-kit="ferias"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="salario"], [data-ct-theme="dark"] [data-kit="salario"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="rescisao"], [data-ct-theme="dark"] [data-kit="rescisao"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
+[data-ct-theme="dark"][data-kit="aluguel"], [data-ct-theme="dark"] [data-kit="aluguel"] { --k-ink: color-mix(in srgb, var(--k) 62%, #FFFFFF); }
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
