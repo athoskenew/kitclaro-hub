@@ -1,0 +1,29 @@
+/* Kit Claro 2.0.0 — só o que esta ferramenta tem de próprio; o comum está em kit.css. */
+.f1b { fill: color-mix(in srgb, var(--k) 78%, var(--ct-surface)); }
+.filtered .tools li.big { grid-column: span 4; }
+@media (max-width: 980px) { .filtered .tools li.big { grid-column: span 6; } }
+@media (max-width: 640px) { .filtered .tools li.big { grid-column: 1 / -1; } }
+.finder { display: grid; grid-template-columns: minmax(0, 420px) auto; gap: 14px 18px; align-items: end; justify-content: space-between; margin-bottom: 14px; }
+.finder ct-segmented { width: auto; }
+.tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+.tools li { grid-column: span 4; }
+.tools li.big { grid-column: span 6; }
+.tools a { display: flex; flex-direction: column; height: 100%; border-radius: 24px; overflow: hidden; background: var(--k-soft); color: var(--ct-fg) !important; text-decoration: none; transition: transform .15s; border-bottom: 5px solid var(--k-line); }
+.tools .pic { height: 150px; padding: 24px 24px 0; display: flex; align-items: flex-end; justify-content: center; }
+.tools .big .pic { height: 180px; }
+.tools .pic svg { width: 100%; max-width: 280px; height: 100%; }
+.tools .txt { padding: 18px 24px 22px; display: grid; gap: 5px; }
+.tools h2 { font-size: 21px; color: var(--ct-fg); }
+.tools p { font-size: 15px; line-height: 1.5; color: var(--ct-fg-body); }
+.tools .cat { font-size: 14px; font-weight: 600; color: var(--k-ink); }
+@media (hover: hover) { .tools a:hover { transform: translateY(-3px); border-bottom-color: var(--k); } .tools a:hover h2 { color: var(--k-ink); } }
+.tools a:active { transform: translateY(2px); }
+@media (prefers-reduced-motion: reduce) { .tools a { transition: none; } .tools a:hover, .tools a:active { transform: none; } }
+.count { font-size: 15px; color: var(--ct-fg-muted); margin-bottom: 14px; }
+@media (max-width: 980px) { .tools li, .tools li.big { grid-column: span 6; } .finder { grid-template-columns: minmax(0, 1fr); } .tools .pic, .tools .big .pic { height: 140px; } }
+@media (max-width: 640px) {
+  .tools { gap: 12px; } .tools li, .tools li.big { grid-column: 1 / -1; }
+  .tools a { flex-direction: row; align-items: center; border-radius: 18px; }
+  .tools .pic, .tools .big .pic { flex: none; width: 104px; height: 88px; padding: 14px 0 14px 14px; align-items: center; } .tools .txt { padding: 14px 16px; gap: 3px; } .tools h2 { font-size: 18px; } .tools p { font-size: 14.5px; line-height: 1.4; }
+  .tools .cat { display: none; }
+}

@@ -1,19 +1,29 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-kit="hub">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ferramentas grátis para o dia a dia | Kit Claro</title>
   <meta name="description" content="Encontre calculadoras e utilitários simples para energia, combustível, juros, porcentagem, prazos, proporção, currículos e recibos.">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://kitclaro.191-252-92-53.sslip.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Ferramentas grátis para o dia a dia | Kit Claro">
   <meta property="og:description" content="Encontre calculadoras e utilitários simples para energia, combustível, juros, porcentagem, prazos, proporção, currículos e recibos.">
   <meta property="og:url" content="https://kitclaro.191-252-92-53.sslip.io/">
-  <link rel="stylesheet" href="/cetrel/tokens.css">
-  <link rel="stylesheet" href="/style.css">
+  <link rel="canonical" href="https://kitclaro.191-252-92-53.sslip.io/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/app.js?v=2.0.0" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,153 +47,30 @@
   </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <span class="brand-mark" aria-hidden="true">KC</span>
-        <span>Kit Claro</span>
-      </a>
-      <button type="button" id="tema-toggle" class="theme-btn" aria-pressed="false">Tema escuro</button>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="hero">
-      <h1>Ferramentas online grátis para o dia a dia</h1>
-      <p class="lead">Escolha uma ferramenta para resolver uma tarefa comum.</p>
-    </section>
-
-    <section class="controls" aria-label="Busca e filtros de ferramentas">
-      <div>
-        <label class="search-label" for="busca">Buscar ferramenta</label>
-        <div class="search-row">
-          <input
-            type="search"
-            id="busca"
-            class="search-input"
-            placeholder="Ex.: desconto, gasolina ou currículo"
-            autocomplete="off"
-          >
-          <button type="button" id="limpar-busca" class="clear-btn" hidden>Limpar</button>
-        </div>
-      </div>
-
-      <nav class="filters" aria-label="Filtrar por categoria">
-        <button type="button" class="chip" data-cat="todas" aria-pressed="true">Todas (10)</button>
-        <button type="button" class="chip" data-cat="casa" aria-pressed="false">Casa e mobilidade (2)</button>
-        <button type="button" class="chip" data-cat="dinheiro" aria-pressed="false">Dinheiro e cálculos (3)</button>
-        <button type="button" class="chip" data-cat="trabalho" aria-pressed="false">Trabalho e organização (4)</button>
-        <button type="button" class="chip" data-cat="reformas" aria-pressed="false">Casa e reformas (1)</button>
-      </nav>
-    </section>
-
-    <p id="contagem" class="status-bar" aria-live="polite">10 ferramentas</p>
-
-    <ul id="lista-ferramentas" class="tools-grid">
-      <li data-cat="casa" data-search="conta de luz consumo aparelho energia kwh casa mobilidade">
-        <a class="tool-card" href="https://energia.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Casa e mobilidade</span>
-          <h2 class="tool-title">Calculadora de Energia</h2>
-          <p class="tool-desc">Estime consumo de aparelhos em kWh e custo.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="casa" data-search="combustivel gasolina etanol carro km/l viagem alcool mobilidade casa">
-        <a class="tool-card" href="https://combustivel.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Casa e mobilidade</span>
-          <h2 class="tool-title">Combustível Claro</h2>
-          <p class="tool-desc">Compare etanol e gasolina e estime custo por km/viagem.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="dinheiro" data-search="percentual aumento desconto porcentagem variacao dinheiro calculos">
-        <a class="tool-card" href="https://porcento.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Dinheiro e cálculos</span>
-          <h2 class="tool-title">Porcento</h2>
-          <p class="tool-desc">Calcule porcentagem, desconto, acréscimo e variação.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="dinheiro" data-search="juros taxa parcelas aporte composto a vista parcelado dinheiro calculos">
-        <a class="tool-card" href="https://juros.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Dinheiro e cálculos</span>
-          <h2 class="tool-title">Juro Claro</h2>
-          <p class="tool-desc">Simule juros compostos, aportes e comparação à vista/parcelado.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="dinheiro" data-search="proporcao regra de tres quantidade receita direta inversa dinheiro calculos">
-        <a class="tool-card" href="https://proporcao.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Dinheiro e cálculos</span>
-          <h2 class="tool-title">Proporção Clara</h2>
-          <p class="tool-desc">Resolva regra de três direta ou inversa e veja a proporção.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="trabalho" data-search="curriculo emprego vaga ats cv pdf trabalho organizacao">
-        <a class="tool-card" href="https://curriculo.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Trabalho e organização</span>
-          <h2 class="tool-title">Criador de Currículo ATS</h2>
-          <p class="tool-desc">Monte um currículo e gere PDF.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="trabalho" data-search="prazo data dias uteis corridos intervalo trabalho organizacao">
-        <a class="tool-card" href="https://prazo.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Trabalho e organização</span>
-          <h2 class="tool-title">Prazo Claro</h2>
-          <p class="tool-desc">Some ou conte dias corridos/úteis com exclusões informadas.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-
-      <li data-cat="trabalho" data-search="recibo pagamento prestacao de servico documento pdf trabalho organizacao">
-        <a class="tool-card" href="https://recibo.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Trabalho e organização</span>
-          <h2 class="tool-title">Recibo Claro</h2>
-          <p class="tool-desc">Preencha e imprima um recibo simples em PDF.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-      <li data-cat="reformas" data-search="metro quadrado m2 reforma piso tinta parede area comodo caixa casa reformas">
-        <a class="tool-card" href="https://metragem.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Casa e reformas</span>
-          <h2 class="tool-title">Metragem Clara</h2>
-          <p class="tool-desc">Calcule áreas de cômodos, estime embalagens de piso e tinta pelo rendimento informado.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-      <li data-cat="trabalho" data-search="horas jornada intervalo almoco banco de horas horas trabalhadas duracao trabalho organizacao">
-        <a class="tool-card" href="https://hora.191-252-92-53.sslip.io/">
-          <span class="tool-cat">Trabalho e organização</span>
-          <h2 class="tool-title">Hora Clara</h2>
-          <p class="tool-desc">Calcule horas líquidas com intervalo, some períodos e confira um saldo informativo de banco de horas.</p>
-          <span class="tool-cta">Abrir ferramenta &rarr;</span>
-        </a>
-      </li>
-    </ul>
-
-    <div id="estado-vazio" class="empty-state" hidden>
-      <p>Nenhuma ferramenta encontrada para essa combinação.</p>
-      <button type="button" id="resetar-filtros" class="reset-btn">Limpar busca e filtros</button>
-    </div>
-
-    <p class="site-note">Cada utilitário funciona no próprio site; consulte nele as informações e condições de uso.</p>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>Kit Claro — Ferramentas do dia a dia</span>
-      <span>Catálogo estático, sem cadastro e sem rastreamento de buscas.</span>
-    </div>
-  </footer>
-
-  <script src="/app.js" defer></script>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="7.500" height="7.500" rx="2.200" fill="currentColor"/><rect x="13" y="3.500" width="7.500" height="7.500" rx="3.750" fill="currentColor" opacity=".7"/><rect x="3.500" y="13" width="7.500" height="7.500" rx="3.750" fill="currentColor" opacity=".7"/><rect x="13" y="13" width="7.500" height="7.500" rx="2.200" fill="currentColor"/></svg></span><span>Kit Claro</span></a>
+  <nav aria-label="Principal"><ct-theme-toggle></ct-theme-toggle></nav>
+</div></header>
+<main id="conteudo" class="wrap">
+<div class="intro"><h1>Ferramentas online grátis para o dia a dia</h1><p>Abra, preencha e veja a resposta desenhada na hora. Sem cadastro.</p></div>
+<section class="finder" aria-label="Busca e filtros de ferramentas"><ct-field id="busca" type="search" label="Buscar ferramenta" placeholder="Ex.: desconto, gasolina ou currículo"></ct-field>
+<ct-segmented id="categorias" raised value="todas" label="Filtrar por categoria"><option value="todas" data-count="10">Todas</option><option value="casa" data-count="2">Mobilidade</option><option value="dinheiro" data-count="3">Dinheiro</option><option value="trabalho" data-count="4">Trabalho</option><option value="reformas" data-count="1">Reformas</option></ct-segmented></section>
+<p id="contagem" class="count" aria-live="polite">10 ferramentas</p>
+<ul id="lista-ferramentas" class="tools"><li data-cat="casa" data-search="conta de luz consumo aparelho energia kwh casa mobilidade" class="big"><a href="https://energia.191-252-92-53.sslip.io/" data-kit="energia"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="8" y="20" width="22" height="92" rx="6" class="fs"/><rect x="36" y="20" width="22" height="92" rx="6" class="fs"/><rect x="36" y="78" width="22" height="34" rx="6" class="f1"/><rect x="64" y="20" width="22" height="92" rx="6" class="fs"/><rect x="64" y="78" width="22" height="34" rx="6" class="f1"/><rect x="92" y="20" width="22" height="92" rx="6" class="fs"/><rect x="92" y="42" width="22" height="70" rx="6" class="f1"/><rect x="120" y="20" width="22" height="92" rx="6" class="fs"/><rect x="120" y="42" width="22" height="70" rx="6" class="f1"/><rect x="148" y="20" width="22" height="92" rx="6" class="fs"/><rect x="148" y="42" width="22" height="70" rx="6" class="f1"/><rect x="176" y="20" width="22" height="92" rx="6" class="fs"/><rect x="176" y="78" width="22" height="34" rx="6" class="f1"/><rect x="204" y="20" width="22" height="92" rx="6" class="fs"/></svg></div><div class="txt"><span class="cat">Casa e mobilidade</span><h2>Calculadora de Energia</h2><p>Estime consumo de aparelhos em kWh e custo.</p></div></a></li>
+<li data-cat="casa" data-search="combustivel gasolina etanol carro km/l viagem alcool mobilidade casa" class="big"><a href="https://combustivel.191-252-92-53.sslip.io/" data-kit="combustivel"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="20" y="6" width="92" height="108" rx="16" class="fs"/><rect x="26" y="46" width="80" height="62" rx="11" class="f1"/><rect x="128" y="6" width="92" height="108" rx="16" class="fs"/><rect x="134" y="24" width="80" height="84" rx="11" class="f2"/></svg></div><div class="txt"><span class="cat">Casa e mobilidade</span><h2>Combustível Claro</h2><p>Compare etanol e gasolina e estime custo por km/viagem.</p></div></a></li>
+<li data-cat="dinheiro" data-search="percentual aumento desconto porcentagem variacao dinheiro calculos"><a href="https://porcento.191-252-92-53.sslip.io/" data-kit="porcento"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="8" y="4" width="18" height="18" rx="5" class="f1"/><rect x="8" y="27" width="18" height="18" rx="5" class="f1"/><rect x="8" y="50" width="18" height="18" rx="5" class="f1"/><rect x="8" y="73" width="18" height="18" rx="5" class="f1"/><rect x="8" y="96" width="18" height="18" rx="5" class="f1"/><rect x="31" y="4" width="18" height="18" rx="5" class="f1"/><rect x="31" y="27" width="18" height="18" rx="5" class="f1"/><rect x="31" y="50" width="18" height="18" rx="5" class="f1"/><rect x="31" y="73" width="18" height="18" rx="5" class="f1"/><rect x="31" y="96" width="18" height="18" rx="5" class="f1"/><rect x="54" y="4" width="18" height="18" rx="5" class="f1"/><rect x="54" y="27" width="18" height="18" rx="5" class="f1"/><rect x="54" y="50" width="18" height="18" rx="5" class="f1"/><rect x="54" y="73" width="18" height="18" rx="5" class="f1"/><rect x="54" y="96" width="18" height="18" rx="5" class="f1"/><rect x="77" y="4" width="18" height="18" rx="5" class="f1"/><rect x="77" y="27" width="18" height="18" rx="5" class="f1"/><rect x="77" y="50" width="18" height="18" rx="5" class="f1"/><rect x="77" y="73" width="18" height="18" rx="5" class="f1"/><rect x="77" y="96" width="18" height="18" rx="5" class="f1"/><rect x="100" y="4" width="18" height="18" rx="5" class="f1"/><rect x="100" y="27" width="18" height="18" rx="5" class="f1"/><rect x="100" y="50" width="18" height="18" rx="5" class="f1"/><rect x="100" y="73" width="18" height="18" rx="5" class="f1"/><rect x="100" y="96" width="18" height="18" rx="5" class="f1"/><rect x="123" y="4" width="18" height="18" rx="5" class="f1"/><rect x="123" y="27" width="18" height="18" rx="5" class="f1"/><rect x="123" y="50" width="18" height="18" rx="5" class="f1"/><rect x="123" y="73" width="18" height="18" rx="5" class="f1"/><rect x="123" y="96" width="18" height="18" rx="5" class="f1"/><rect x="146" y="4" width="18" height="18" rx="5" class="f1"/><rect x="146" y="27" width="18" height="18" rx="5" class="f1"/><rect x="146" y="50" width="18" height="18" rx="5" class="f1"/><rect x="146" y="73" width="18" height="18" rx="5" class="fs"/><rect x="146" y="96" width="18" height="18" rx="5" class="fs"/><rect x="169" y="4" width="18" height="18" rx="5" class="fs"/><rect x="169" y="27" width="18" height="18" rx="5" class="fs"/><rect x="169" y="50" width="18" height="18" rx="5" class="fs"/><rect x="169" y="73" width="18" height="18" rx="5" class="fs"/><rect x="169" y="96" width="18" height="18" rx="5" class="fs"/><rect x="192" y="4" width="18" height="18" rx="5" class="fs"/><rect x="192" y="27" width="18" height="18" rx="5" class="fs"/><rect x="192" y="50" width="18" height="18" rx="5" class="fs"/><rect x="192" y="73" width="18" height="18" rx="5" class="fs"/><rect x="192" y="96" width="18" height="18" rx="5" class="fs"/><rect x="215" y="4" width="18" height="18" rx="5" class="fs"/><rect x="215" y="27" width="18" height="18" rx="5" class="fs"/><rect x="215" y="50" width="18" height="18" rx="5" class="fs"/><rect x="215" y="73" width="18" height="18" rx="5" class="fs"/><rect x="215" y="96" width="18" height="18" rx="5" class="fs"/></svg></div><div class="txt"><span class="cat">Dinheiro e cálculos</span><h2>Porcento</h2><p>Calcule porcentagem, desconto, acréscimo e variação.</p></div></a></li>
+<li data-cat="dinheiro" data-search="juros taxa parcelas aporte composto a vista parcelado dinheiro calculos"><a href="https://juros.191-252-92-53.sslip.io/" data-kit="juros"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="6" y="90" width="25" height="26" rx="6" class="f2"/><rect x="6" y="90" width="25" height="26" rx="5" class="f1"/><rect x="39" y="79" width="25" height="37" rx="6" class="f2"/><rect x="39" y="84" width="25" height="32" rx="5" class="f1"/><rect x="72" y="67" width="25" height="49" rx="6" class="f2"/><rect x="72" y="78" width="25" height="38" rx="5" class="f1"/><rect x="105" y="52" width="25" height="64" rx="6" class="f2"/><rect x="105" y="72" width="25" height="44" rx="5" class="f1"/><rect x="138" y="34" width="25" height="82" rx="6" class="f2"/><rect x="138" y="66" width="25" height="50" rx="5" class="f1"/><rect x="171" y="14" width="25" height="102" rx="6" class="f2"/><rect x="171" y="60" width="25" height="56" rx="5" class="f1"/><rect x="204" y="0" width="25" height="116" rx="6" class="f2"/><rect x="204" y="54" width="25" height="62" rx="5" class="f1"/></svg></div><div class="txt"><span class="cat">Dinheiro e cálculos</span><h2>Juro Claro</h2><p>Simule juros compostos, aportes e comparação à vista/parcelado.</p></div></a></li>
+<li data-cat="dinheiro" data-search="proporcao regra de tres quantidade receita direta inversa dinheiro calculos"><a href="https://proporcao.191-252-92-53.sslip.io/" data-kit="proporcao"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="0" y="14" width="112" height="38" rx="11" class="fs"/><rect x="5" y="19" width="52" height="28" rx="8" class="f1"/><rect x="128" y="14" width="112" height="38" rx="11" class="fs"/><rect x="133" y="19" width="52" height="28" rx="8" class="fl"/><rect x="0" y="66" width="112" height="38" rx="11" class="fs"/><rect x="5" y="71" width="102" height="28" rx="8" class="f1"/><rect x="128" y="66" width="112" height="38" rx="11" class="fs"/><rect x="133" y="71" width="102" height="28" rx="8" class="f2"/></svg></div><div class="txt"><span class="cat">Dinheiro e cálculos</span><h2>Proporção Clara</h2><p>Resolva regra de três direta ou inversa e veja a proporção.</p></div></a></li>
+<li data-cat="trabalho" data-search="curriculo emprego vaga ats cv pdf trabalho organizacao"><a href="https://curriculo.191-252-92-53.sslip.io/" data-kit="curriculo"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="62" y="0" width="116" height="150" rx="8" class="fs"/><rect x="76" y="16" width="56" height="10" rx="5" class="f1"/><rect x="76" y="32" width="36" height="6" rx="3" class="fl"/><rect x="76" y="50" width="88" height="6" rx="3" class="fl"/><rect x="76" y="62" width="88" height="6" rx="3" class="fl"/><rect x="76" y="74" width="60" height="6" rx="3" class="fl"/><rect x="76" y="94" width="40" height="8" rx="4" class="f1"/><rect x="76" y="110" width="88" height="6" rx="3" class="fl"/><circle cx="178" cy="30" r="20" class="f2"/><path d="M169 30l6 6 11-12" fill="none" stroke="#33240A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt"><span class="cat">Trabalho e organização</span><h2>Criador de Currículo ATS</h2><p>Monte um currículo e gere PDF.</p></div></a></li>
+<li data-cat="trabalho" data-search="prazo data dias uteis corridos intervalo trabalho organizacao"><a href="https://prazo.191-252-92-53.sslip.io/" data-kit="prazo"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="12" y="4" width="26" height="24" rx="7" class="fl"/><rect x="43" y="4" width="26" height="24" rx="7" class="f2"/><rect x="74" y="4" width="26" height="24" rx="7" class="f1"/><rect x="105" y="4" width="26" height="24" rx="7" class="f1"/><rect x="136" y="4" width="26" height="24" rx="7" class="f1"/><rect x="167" y="4" width="26" height="24" rx="7" class="f1"/><rect x="198" y="4" width="26" height="24" rx="7" class="fl"/><rect x="12" y="33" width="26" height="24" rx="7" class="fl"/><rect x="43" y="33" width="26" height="24" rx="7" class="f1"/><rect x="74" y="33" width="26" height="24" rx="7" class="f1"/><rect x="105" y="33" width="26" height="24" rx="7" class="f1"/><rect x="136" y="33" width="26" height="24" rx="7" class="f1"/><rect x="167" y="33" width="26" height="24" rx="7" class="f1"/><rect x="198" y="33" width="26" height="24" rx="7" class="fl"/><rect x="12" y="62" width="26" height="24" rx="7" class="fl"/><rect x="43" y="62" width="26" height="24" rx="7" class="f1"/><rect x="74" y="62" width="26" height="24" rx="7" class="f1"/><rect x="105" y="62" width="26" height="24" rx="7" class="f1"/><rect x="136" y="62" width="26" height="24" rx="7" class="f1"/><rect x="167" y="62" width="26" height="24" rx="7" class="f1"/><rect x="198" y="62" width="26" height="24" rx="7" class="fl"/><rect x="12" y="91" width="26" height="24" rx="7" class="fl"/><rect x="43" y="91" width="26" height="24" rx="7" class="f1"/><rect x="74" y="91" width="26" height="24" rx="7" class="fs"/><rect x="105" y="91" width="26" height="24" rx="7" class="fs"/><rect x="136" y="91" width="26" height="24" rx="7" class="fs"/><rect x="167" y="91" width="26" height="24" rx="7" class="fs"/><rect x="198" y="91" width="26" height="24" rx="7" class="fl"/></svg></div><div class="txt"><span class="cat">Trabalho e organização</span><h2>Prazo Claro</h2><p>Some ou conte dias corridos/úteis com exclusões informadas.</p></div></a></li>
+<li data-cat="trabalho" data-search="recibo pagamento prestacao de servico documento pdf trabalho organizacao"><a href="https://recibo.191-252-92-53.sslip.io/" data-kit="recibo"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="28" y="12" width="184" height="130" rx="8" class="fs"/><rect x="44" y="30" width="70" height="10" rx="5" class="f1"/><rect x="150" y="26" width="46" height="18" rx="6" class="f2"/><rect x="44" y="58" width="152" height="6" rx="3" class="fl"/><rect x="44" y="70" width="152" height="6" rx="3" class="fl"/><rect x="44" y="82" width="96" height="6" rx="3" class="fl"/><path d="M80 112c10-14 16-14 14-2s10 4 16-4 10 6 20 2 14-4 30-2" fill="none" class="s1" stroke-width="3.500" stroke-linecap="round"/></svg></div><div class="txt"><span class="cat">Trabalho e organização</span><h2>Recibo Claro</h2><p>Preencha e imprima um recibo simples em PDF.</p></div></a></li>
+<li data-cat="reformas" data-search="metro quadrado m2 reforma piso tinta parede area comodo caixa casa reformas" class="big"><a href="https://metragem.191-252-92-53.sslip.io/" data-kit="metragem"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="24" y="2" width="30" height="28" rx="3" class="f1b"/><rect x="24" y="32" width="30" height="28" rx="3" class="f1"/><rect x="24" y="62" width="30" height="28" rx="3" class="f1b"/><rect x="24" y="92" width="30" height="28" rx="3" class="f1"/><rect x="56" y="2" width="30" height="28" rx="3" class="f1"/><rect x="56" y="32" width="30" height="28" rx="3" class="f1b"/><rect x="56" y="62" width="30" height="28" rx="3" class="f1"/><rect x="56" y="92" width="30" height="28" rx="3" class="f1b"/><rect x="88" y="2" width="30" height="28" rx="3" class="f1b"/><rect x="88" y="32" width="30" height="28" rx="3" class="f1"/><rect x="88" y="62" width="30" height="28" rx="3" class="f1b"/><rect x="88" y="92" width="30" height="28" rx="3" class="f1"/><rect x="120" y="2" width="30" height="28" rx="3" class="f1"/><rect x="120" y="32" width="30" height="28" rx="3" class="f1b"/><rect x="120" y="62" width="30" height="28" rx="3" class="f1"/><rect x="120" y="92" width="30" height="28" rx="3" class="f1b"/><rect x="152" y="62" width="30" height="28" rx="3" class="f1b"/><rect x="152" y="92" width="30" height="28" rx="3" class="f1"/><rect x="184" y="62" width="30" height="28" rx="3" class="f1"/><rect x="184" y="92" width="30" height="28" rx="3" class="f1b"/></svg></div><div class="txt"><span class="cat">Casa e reformas</span><h2>Metragem Clara</h2><p>Calcule áreas de cômodos, estime embalagens de piso e tinta pelo rendimento informado.</p></div></a></li>
+<li data-cat="trabalho" data-search="horas jornada intervalo almoco banco de horas horas trabalhadas duracao trabalho organizacao" class="big"><a href="https://hora.191-252-92-53.sslip.io/" data-kit="hora"><div class="pic" aria-hidden="true"><svg viewBox="0 0 240 120"><rect x="0" y="34" width="240" height="54" rx="14" class="fs"/><rect x="28" y="40" width="184" height="42" rx="9" class="f1"/><rect x="104" y="40" width="30" height="42" rx="4" class="f2"/><rect x="26" y="98" width="3" height="10" rx="1" class="fl"/><rect x="57" y="98" width="3" height="10" rx="1" class="fl"/><rect x="88" y="98" width="3" height="10" rx="1" class="fl"/><rect x="119" y="98" width="3" height="10" rx="1" class="fl"/><rect x="150" y="98" width="3" height="10" rx="1" class="fl"/><rect x="181" y="98" width="3" height="10" rx="1" class="fl"/><rect x="212" y="98" width="3" height="10" rx="1" class="fl"/></svg></div><div class="txt"><span class="cat">Trabalho e organização</span><h2>Hora Clara</h2><p>Calcule horas líquidas com intervalo, some períodos e confira um saldo informativo de banco de horas.</p></div></a></li>
+</ul>
+<div id="estado-vazio" hidden><ct-empty-state icon="search" heading="Nenhuma ferramenta encontrada">Tente outra palavra ou veja todas as categorias.<ct-button slot="actions" id="resetar-filtros" variant="soft">Limpar busca e filtros</ct-button></ct-empty-state></div>
+<p class="foot-note">Cada utilitário funciona no próprio site; consulte nele as informações e condições de uso.</p>
+</main>
+<footer class="bottom no-print"><div class="wrap"><div class="fine"><span>Kit Claro — Ferramentas do dia a dia. Catálogo estático, sem cadastro e sem rastreamento de buscas</span></div></div></footer>
 </body>
 </html>

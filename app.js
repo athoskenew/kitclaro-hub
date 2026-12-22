@@ -1,12 +1,10 @@
 (function () {
   var input = document.getElementById('busca');
-  var clearBtn = document.getElementById('limpar-busca');
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-cat]'));
+  var cats = document.getElementById('categorias');
   var items = Array.prototype.slice.call(document.querySelectorAll('#lista-ferramentas > li'));
   var countEl = document.getElementById('contagem');
   var emptyEl = document.getElementById('estado-vazio');
   var resetBtn = document.getElementById('resetar-filtros');
-  var themeBtn = document.getElementById('tema-toggle');
 
   var activeCat = 'todas';
 
@@ -21,7 +19,6 @@
 
   function applyFilter() {
     var q = norm(input ? input.value : '');
-    if (clearBtn) clearBtn.hidden = q.length === 0;
 
     var visible = 0;
     for (var i = 0; i < items.length; i++) {
@@ -43,52 +40,23 @@
       }
     }
     if (emptyEl) emptyEl.hidden = visible > 0;
+    document.body.classList.toggle('filtered', !!q || activeCat !== 'todas');
   }
 
   if (input) {
     input.addEventListener('input', applyFilter);
   }
 
-  if (clearBtn) {
-    clearBtn.addEventListener('click', function () {
-      input.value = '';
-      applyFilter();
-      input.focus();
-    });
-  }
-
-  chips.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      activeCat = btn.getAttribute('data-cat') || 'todas';
-      chips.forEach(function (c) {
-        c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
-      });
-      applyFilter();
-    });
-  });
+  cats.addEventListener('change', function () { activeCat = cats.value; applyFilter(); });
 
   if (resetBtn) {
     resetBtn.addEventListener('click', function () {
       if (input) input.value = '';
       activeCat = 'todas';
-      chips.forEach(function (c) {
-        c.setAttribute('aria-pressed', c.getAttribute('data-cat') === 'todas' ? 'true' : 'false');
-      });
+      cats.value = 'todas';
       applyFilter();
       if (input) input.focus();
     });
   }
 
-  if (themeBtn) {
-    themeBtn.addEventListener('click', function () {
-      var root = document.documentElement;
-      var current = root.getAttribute('data-ct-theme');
-      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      var isDark = current ? current === 'dark' : prefersDark;
-      var next = isDark ? 'light' : 'dark';
-      root.setAttribute('data-ct-theme', next);
-      themeBtn.setAttribute('aria-pressed', next === 'dark' ? 'true' : 'false');
-      themeBtn.textContent = next === 'dark' ? 'Tema claro' : 'Tema escuro';
-    });
-  }
 })();
