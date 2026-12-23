@@ -39,6 +39,7 @@
 [data-kit="ipva"] { --k: #B45309; --k2: #0369A1; }
 [data-kit="escada"] { --k: #4F46E5; --k2: #0EA5E9; }
 [data-kit="solar"] { --k: #D97706; --k2: #0284C7; }
+[data-kit="tijolo"] { --k: #C2410C; --k2: #475569; }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="iluminacao"], [data-ct-theme="dark"] [data-kit="iluminacao"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="ferias"], [data-ct-theme="dark"] [data-kit="ferias"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
