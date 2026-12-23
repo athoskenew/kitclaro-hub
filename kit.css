@@ -247,3 +247,4 @@ fieldset + fieldset { margin-top: 24px; padding-top: 22px; border-top: 1px solid
 
 .tscroll { display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .tscroll table { width: 100%; min-width: 0; border-collapse: collapse; }
+[data-kit="seguro-desemprego"] { --k: #0284C7; --k2: #0369A1; }
