@@ -41,6 +41,7 @@
 [data-kit="solar"] { --k: #D97706; --k2: #0284C7; }
 [data-kit="tijolo"] { --k: #C2410C; --k2: #475569; }
 [data-kit="fgts"] { --k: #0284C7; --k2: #0D9488; }
+[data-kit="renda-fixa"] { --k: #059669; --k2: #2563EB; }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="iluminacao"], [data-ct-theme="dark"] [data-kit="iluminacao"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="ferias"], [data-ct-theme="dark"] [data-kit="ferias"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
