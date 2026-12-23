@@ -45,6 +45,7 @@
 [data-kit="caixa-dagua"] { --k: #0284C7; --k2: #0891B2; }
 [data-kit="carro"] { --k: #1D4ED8; --k2: #0F766E; }
 [data-kit="hora-extra"] { --k: #4F46E5; --k2: #D97706; }
+[data-kit="irpf"] { --k: #047857; --k2: #B45309; }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="iluminacao"], [data-ct-theme="dark"] [data-kit="iluminacao"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="ferias"], [data-ct-theme="dark"] [data-kit="ferias"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
