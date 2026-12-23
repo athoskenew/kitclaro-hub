@@ -48,6 +48,7 @@
 [data-kit="irpf"] { --k: #047857; --k2: #B45309; }
 [data-kit="fio"] { --k: #EA580C; --k2: #0284C7; }
 [data-kit="racao"] { --k: #B45309; --k2: #0F766E; }
+[data-kit="decimo-terceiro"] { --k: #047857; --k2: #0F766E; }
 [data-kit="inss"] { --k: #0369A1; --k2: #0F766E; }
 [data-ct-theme="dark"][data-kit="energia"], [data-ct-theme="dark"] [data-kit="energia"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
 [data-ct-theme="dark"][data-kit="iluminacao"], [data-ct-theme="dark"] [data-kit="iluminacao"] { --k-ink: color-mix(in srgb, var(--k) 72%, #FFFFFF); }
