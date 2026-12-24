@@ -59,4 +59,21 @@
     });
   }
 
+  try {
+    var sp = new URLSearchParams(window.location.search);
+    var initQ = sp.get('q');
+    var initCat = sp.get('cat');
+    var validCats = { todas: 1, casa: 1, dinheiro: 1, trabalho: 1, reformas: 1 };
+    if (initCat && validCats[initCat]) {
+      activeCat = initCat;
+      if (cats) cats.value = initCat;
+    }
+    if (initQ && input) {
+      input.value = initQ;
+    }
+    if (initQ || (initCat && validCats[initCat])) {
+      applyFilter();
+    }
+  } catch (e) {}
+
 })();
